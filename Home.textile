@@ -25,3 +25,17 @@ may differ slightly from what is provided above.
 Once all these dependencies are installed, you need to run
 
 make
+
+under the src directory of cashlib. You can use the
+
+test
+
+command to run some test scripts on cashlib, and obtain performance 
+measurements.
+
+
+
+Note: The above installation have been tested using Ubuntu 10.04. All 
+packages were installed using Synaptic Package Manager with any extra 
+dependencies accepted during installation. No configuration was found 
+necessary.
