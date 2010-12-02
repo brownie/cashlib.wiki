@@ -1,1 +1,27 @@
 Welcome to the cashlib wiki!
+
+
+INSTALL
+
+Cashlib does not require any installation but has some dependencies. If 
+those are not installed properly, the "make" command will give errors. 
+Therefore, you should first install the following:
+
+i)   Open SSL development library
+     libssl-dev
+ii)  Boost development libraries
+     libboost-dev
+     libboost-thread-dev
+     libboost-iostreams-dev
+     libboost-program-options-dev
+iii) GNU Multi-Precision Arithmetic Library (GMP)
+     libgmp-dev
+iv)  ANTLR development library
+     libantlr-dev
+
+The exact library package names might contain version numbers, and hence 
+may differ slightly from what is provided above.
+
+Once all these dependencies are installed, you need to run
+
+make
