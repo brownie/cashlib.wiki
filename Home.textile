@@ -1,11 +1,21 @@
-Welcome to the cashlib wiki!
-
-
-INSTALL
+Welcome to the Cashlib wiki!
 
 Cashlib does not require any installation but has some dependencies. If 
 those are not installed properly, the "make" command will give errors. 
 Therefore, you should first install the following:
+
+i)   Open SSL development library
+ii)  Boost development libraries
+iii) GNU Multi-Precision Arithmetic Library (GMP)
+iv)  ANTLR development library
+v)   Git
+
+
+UBUNTU INSTALL
+
+Install the following packages using Synaptic Package Manager with any extra 
+dependencies accepted during installation. No configuration will be
+necessary.
 
 i)   Open SSL development library
      libssl-dev
@@ -18,24 +28,45 @@ iii) GNU Multi-Precision Arithmetic Library (GMP)
      libgmp-dev
 iv)  ANTLR development library
      libantlr-dev
+v)   Git
+     git
 
 The exact library package names might contain version numbers, and hence 
 may differ slightly from what is provided above.
 
-Once all these dependencies are installed, you need to run
+
+PARDUS INSTALL
+
+Default Pardus 2011 install does not come with even basic packages needed. Therefore, use the Pisi Package Manager to install the following packages:
+
+* git
+* make
+* gcc
+* pkgconfig
+* glibc-devel
+* kernel-headers
+* openssl-devel
+* boost-devel
+* antlr
+* gmp-devel
+
+If you cannot find any of these packages, add this repository in the settings:
+http://pakete.pardususer.de/pardus-2011/x86_64/pisi-index.xml.xz
+
+
+
+RUNNING
+
+Once all these dependencies are installed, you need to download Cashlib from github using the following command:
+git clone 
+
+Then, change the directory to cashlib/src and run
 
 make
 
-under the src directory of cashlib. You can use the
+Hopefully, you will get no errors. Now you can use the
 
-test
+./test
 
 command to run some test scripts on cashlib, and obtain performance 
 measurements.
-
-
-
-Note: The above installation have been tested using Ubuntu 10.04. All 
-packages were installed using Synaptic Package Manager with any extra 
-dependencies accepted during installation. No configuration was found 
-necessary.
