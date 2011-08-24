@@ -1,8 +1,6 @@
 Welcome to the Cashlib wiki!
 
-Cashlib does not require any installation but has some dependencies. If 
-those are not installed properly, the "make" command will give errors. 
-Therefore, you should first install the following:
+Cashlib does not require any installation but has some dependencies. If those are not installed properly, the "make" command will give errors. Therefore, you should first install the following:
 
 i)   Open SSL development library
 ii)  Boost development libraries
@@ -11,31 +9,23 @@ iv)  ANTLR development library
 v)   Git
 
 
-UBUNTU INSTALL
+*UBUNTU INSTALL*
 
-Install the following packages using Synaptic Package Manager with any extra 
-dependencies accepted during installation. No configuration will be
-necessary.
+Install the following packages using Synaptic Package Manager with any extra dependencies accepted during installation. No configuration will be necessary.
 
-i)   Open SSL development library
-     libssl-dev
-ii)  Boost development libraries
-     libboost-dev
-     libboost-thread-dev
-     libboost-iostreams-dev
-     libboost-program-options-dev
-iii) GNU Multi-Precision Arithmetic Library (GMP)
-     libgmp-dev
-iv)  ANTLR development library
-     libantlr-dev
-v)   Git
-     git
+* libssl-dev
+* libboost-dev
+* libboost-thread-dev
+* libboost-iostreams-dev
+* libboost-program-options-dev
+* libgmp-dev
+* libantlr-dev
+* git
 
-The exact library package names might contain version numbers, and hence 
-may differ slightly from what is provided above.
+The exact library package names might contain version numbers, and hence may differ slightly from what is provided above. Alternatively, you may install _libboost-all_ instead of parts.
 
 
-PARDUS INSTALL
+*PARDUS INSTALL*
 
 Default Pardus 2011 install does not come with even basic packages needed. Therefore, use the Pisi Package Manager to install the following packages:
 
@@ -55,7 +45,7 @@ http://pakete.pardususer.de/pardus-2011/x86_64/pisi-index.xml.xz
 
 
 
-RUNNING
+*RUNNING*
 
 Once all these dependencies are installed, you need to download Cashlib from github using the following command:
 
@@ -70,5 +60,4 @@ Hopefully, you will get no errors. Now you can use the
 
 @./test@
 
-command to run some test scripts on cashlib, and obtain performance 
-measurements.
+command to run some test scripts on cashlib, and obtain performance measurements.
