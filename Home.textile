@@ -58,15 +58,17 @@ http://pakete.pardususer.de/pardus-2011/x86_64/pisi-index.xml.xz
 RUNNING
 
 Once all these dependencies are installed, you need to download Cashlib from github using the following command:
-git clone 
+
+@git clone git://github.com/brownie/cashlib.git@
+
 
 Then, change the directory to cashlib/src and run
 
-make
+@make@
 
 Hopefully, you will get no errors. Now you can use the
 
-./test
+@./test@
 
 command to run some test scripts on cashlib, and obtain performance 
 measurements.
