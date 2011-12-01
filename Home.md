@@ -44,6 +44,16 @@ If you cannot find any of these packages, add this repository in the settings:
 http://pakete.pardususer.de/pardus-2011/x86_64/pisi-index.xml.xz
 
 
+*MAC OS X LION INSTALL*
+
+1. Install Xcode using the Mac App Store
+2. Install MacPorts from http://www.macports.org/
+3. Open up a Terminal and run the following commands
+@sudo port install pkgconfig@
+@sudo port install openssl@
+@sudo port install boost@
+@sudo port install gmp@
+
 
 *RUNNING*
 
