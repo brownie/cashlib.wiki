@@ -83,3 +83,10 @@ Hopefully, you will get no errors. Now you can use the
 `./test`
 
 command to run some test scripts on cashlib, and obtain performance measurements.
+
+
+##TROUBLESHOOTING##
+
+* I receive a compiler error regarding boost libraries
+
+`Newer boost libraries do not use the "-mt" suffix for multithreading support. Edit the makefile, and remove all "-mt" suffixes.`
